@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas with u ♡</title>
+<style>
+:root{--pink:#f5a9c5;--hot:#d96b98;--cream:#fff4ec;--wine:#873d60;--dark:#54283f;--soft:#ffe1eb;--pixel:"Courier New",monospace}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--dark);font-family:var(--pixel);background:radial-gradient(circle at 12% 18%,#fff9 0 2px,transparent 3px),radial-gradient(circle at 85% 28%,#fff9 0 2px,transparent 3px),linear-gradient(180deg,#f8c5d7 0%,#fce1e8 52%,#fff0e8 100%);background-size:90px 90px,120px 120px,auto;transition:background .4s}
+body.night{background:radial-gradient(circle at 15% 20%,#fff 0 1px,transparent 2px),radial-gradient(circle at 80% 35%,#fff 0 1px,transparent 2px),linear-gradient(180deg,#342d58,#61517d 65%,#a77b9c);color:#fff0f6}
+.wrap{width:min(940px,92vw);margin:auto;padding:34px 0 60px;text-align:center}
+.tiny{font-size:12px;letter-spacing:2px;color:#a65378}.night .tiny,.night .subtitle,.night .footer{color:#ffe0f0}
+h1{font-size:clamp(30px,7vw,58px);line-height:1.05;margin:12px 0;color:#a94d75;text-shadow:3px 3px 0 #fff}.night h1{color:#ffd2e7;text-shadow:3px 3px 0 #4c315e}
+.subtitle{font-size:14px;line-height:1.8;margin:0 auto 24px;max-width:560px}
+.panel{background:#fff8f2ef;border:4px solid #fff;outline:2px solid #df8eae;box-shadow:8px 8px 0 #d98cac;border-radius:4px;padding:clamp(14px,3vw,26px)}
+.art-frame{background:#f9d5e1;border:3px dashed #cf789b;padding:10px;min-height:250px;display:grid;place-items:center;position:relative}
+.art-frame img{display:block;max-width:100%;max-height:560px;object-fit:contain;image-rendering:pixelated}
+.placeholder{padding:35px 15px;line-height:2;color:#9b5575;font-size:14px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px 0 10px}
+button{cursor:pointer;border:3px solid #a94d75;background:#f6b4cc;color:#672d4a;font:bold 14px var(--pixel);padding:13px 17px;box-shadow:4px 4px 0 #a94d75;transition:transform .12s,box-shadow .12s}
+button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #a94d75}button:focus-visible{outline:3px solid #672d4a;outline-offset:4px}
+.music-note{font-size:12px;margin-top:14px;color:#98516f}.footer{margin-top:30px;font-size:12px;line-height:2;color:#98516f}
+.section-title{margin:32px 0 14px;font-size:17px;color:#a94d75;text-shadow:1px 1px white}.night .section-title{color:#ffe0f0;text-shadow:none}
+.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 auto;max-width:650px}
+.gift{min-height:112px;background:#fff4f8;border:3px solid #fff;outline:2px solid #dc8eae;box-shadow:4px 4px 0 #d98cac;display:grid;place-items:center;gap:5px;padding:12px;color:#873d60}
+.gift .emoji{font-size:38px;filter:drop-shadow(2px 2px #efb3ca)}.gift small{font-size:10px}.gift.opened{background:#ffe4ed;opacity:.8}
+
+.toast{position:fixed;right:18px;top:18px;z-index:20;width:min(310px,calc(100vw - 36px));background:#38243d;color:#fff0f6;border:3px solid #f2b6d0;box-shadow:5px 5px 0 #a94d75;padding:13px 15px;text-align:left;display:flex;gap:11px;align-items:center;opacity:0;transform:translateX(120%);transition:all .35s;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(0)}.toast-icon{font-size:28px}.toast strong{display:block;color:#f6c96b;font-size:12px;margin-bottom:5px}.toast span{font-size:11px;line-height:1.5}
+.snow{position:fixed;top:-12px;z-index:2;color:white;pointer-events:none;text-shadow:0 0 3px #e58eb2;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) translateX(25px);opacity:.3}}
+.heart{position:fixed;bottom:-30px;pointer-events:none;z-index:3;animation:floatUp 5s linear forwards}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.modal{display:none;position:fixed;inset:0;background:#54283fcc;z-index:30;padding:20px;place-items:center}.modal.open{display:grid}
+.letter{width:min(560px,95vw);max-height:85vh;overflow:auto;text-align:left;background:#fff8ef;border:4px solid #e7a2bd;box-shadow:8px 8px 0 #9d4e70;padding:26px;line-height:1.9}
+.letter h2{text-align:center;color:#a94d75}.letter p{white-space:pre-wrap;font-family:Georgia,serif;font-size:17px;color:#624052}
+.close{display:block;margin:18px auto 0}
+@media(max-width:520px){.wrap{padding-top:24px}.panel{padding:12px}.art-frame{min-height:190px}.gifts{gap:8px}.gift{min-height:96px;padding:8px}.gift .emoji{font-size:30px}.toast{right:10px;top:10px}}
+</style>
+</head>
+<body>
+<div class="toast" id="achievementToast" role="status" aria-live="polite"><div class="toast-icon">🏆</div><div><strong>LOGRO DESBLOQUEADO!</strong><span id="toastText">You found a secret ♡</span></div></div>
+<main class="wrap">
+  <div class="tiny">✦ UN PEQUEÑO REGALITO ✦</div>
+  <h1>Christmas with u ♡</h1>
+  <p class="subtitle">Un pequeño rinconcito navideño hecho especialmente para ti.<br>Estoy feliz de compartir otro pedacito de estas fechas contigo.</p>
+  <section class="panel" aria-label="Nuestra ilustración navideña">
+    <div class="art-frame">
+      <img src="dibujo.png" alt="Nuestro dibujo frente al arbolito de Navidad" onerror="this.style.display='none';document.getElementById('artPlaceholder').style.display='block'">
+     
+    <div class="music-note">♪ una canción para acompañar este momento ♪</div>
+    <div class="actions">
+      <button id="musicButton" type="button">♫ Musiquita</button>
+      <button id="letterButton" type="button">Abre tu carta ♡</button>
+      <button id="nightButton" type="button">☾ Modo Oscuro</button>
+    </div>
+    <audio id="music" src="musica.mp3" loop preload="none"></audio>
+  </section>
+
+  <h2 class="section-title">✧ Regalitos para ti ✧</h2>
+  <p class="subtitle">Hay tres regalitos escondidos debajo del árbol. ¡Ábrelos!</p>
+  <section class="gifts" aria-label="Regalitos interactivos">
+    <button class="gift" data-gift="0"><span class="emoji">🎁</span><small>Regalito 01</small></button>
+    <button class="gift" data-gift="1"><span class="emoji">🎀</span><small>Regalito 02</small></button>
+    <button class="gift" data-gift="2"><span class="emoji">🧸</span><small>Regalito 03</small></button>
+  </section>
+
+
+  <div class="footer">hecho con amor, solo para mi niño ♡<br>✧ Feliz Navidad ✧</div>
+</main>
+
+<div class="modal" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+  <article class="letter">
+    <div class="tiny" style="text-align:center">✧ UNA CARTA PARA TI ✧</div>
+    <h2 id="letterTitle">Feliz navidad mi niño ♡</h2>
+    <p id="letterText">Mi amor:
+
+Quería hacerte un regalito distinto esta Navidad. Aunque no pueda entregártelo en persona, quería crear algo que fuera solamente nuestro.
+
+Gracias por todos los momentos bonitos, las risas, las partidas y por hacer que incluso los días normales tengan algo especial.
+
+Espero que te guste este pequeño rincón. Lo hice con mucho cariño para ti.
+
+Te quiero muchísimo. ♡</p>
+    <button class="close" id="closeLetter" type="button">Close ♡</button>
+  </article>
+</div>
+<div class="modal" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="giftTitle">
+  <article class="letter">
+    <div class="tiny" style="text-align:center">✧ UNA PEQUEÑA SORPRESA ✧</div>
+    <h2 id="giftTitle">A present for you ♡</h2>
+    <p id="giftText"></p>
+    <button class="close" id="closeGift" type="button">Close ♡</button>
+  </article>
+</div>
+
+<script>
+const music=document.getElementById('music'),musicButton=document.getElementById('musicButton');
+musicButton.addEventListener('click',async()=>{if(music.paused){try{await music.play();musicButton.textContent='♫ Pause music'}catch{musicButton.textContent='Add musica.mp3 first'}}else{music.pause();musicButton.textContent='♫ Play music'}});
+const letterModal=document.getElementById('letterModal'),giftModal=document.getElementById('giftModal');
+document.getElementById('letterButton').addEventListener('click',()=>letterModal.classList.add('open'));
+document.getElementById('closeLetter').addEventListener('click',()=>letterModal.classList.remove('open'));
+document.getElementById('closeGift').addEventListener('click',()=>giftModal.classList.remove('open'));
+[letterModal,giftModal].forEach(m=>m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){letterModal.classList.remove('open');giftModal.classList.remove('open')}});
+
+const toast=document.getElementById('achievementToast'),toastText=document.getElementById('toastText');
+let toastTimer;
+function achievement(title,description){toast.querySelector('strong').textContent='ACHIEVEMENT UNLOCKED!';toastText.textContent=title+' — '+description;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),3900)}
+const gifts=[
+  {title:'A little reminder ♡',text:'Eres una de mis personas favoritas. Gracias por hacer que tantos días sean especiales.'},
+  {title:'Co-op forever 🎮',text:'Mi parte favorita siempre será compartir partidas, risas y momentos contigo.'},
+  {title:'One more hug (for later) ♡',text:'Este regalito viene con un abrazo pendiente para cuando podamos vernos.'}
+];
+document.querySelectorAll('.gift').forEach(btn=>btn.addEventListener('click',()=>{
+ const i=Number(btn.dataset.gift);document.getElementById('giftTitle').textContent=gifts[i].title;document.getElementById('giftText').textContent=gifts[i].text;giftModal.classList.add('open');
+ if(!btn.classList.contains('opened')){btn.classList.add('opened');btn.querySelector('small').textContent='Opened ♡';achievement('Little treasure','You opened a present!')}
+}));
+const found=new Set();
+document.querySelectorAll('.star').forEach(btn=>btn.addEventListener('click',()=>{
+ const i=btn.dataset.star;if(found.has(i))return;found.add(i);btn.classList.add('found');btn.textContent='✦';
+ document.getElementById('progress').textContent='Stars found: '+found.size+' / 5';
+ if(found.size<5)achievement('Star collector','You found a hidden star ('+found.size+'/5)');
+ else achievement('My favorite player ♡','SECRET ACHIEVEMENT · ALL 5 STARS FOUND!');
+}));
+document.getElementById('nightButton').addEventListener('click',()=>{document.body.classList.toggle('night');document.getElementById('nightButton').textContent=document.body.classList.contains('night')?'☀ Modo Claro':'☾ Night mode'});
+function makeSnow(){const s=document.createElement('span');s.className='snow';s.textContent=['❄','✧','·'][Math.floor(Math.random()*3)];s.style.left=Math.random()*100+'vw';s.style.fontSize=(10+Math.random()*13)+'px';const d=5+Math.random()*7;s.style.animationDuration=d+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),d*1000)}
+setInterval(makeSnow,320);
+function makeHeart(){const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','ღ'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*15)+'px';h.style.color=['#d96b98','#bd6288','#ed8caf'][Math.floor(Math.random()*3)];document.body.appendChild(h);setTimeout(()=>h.remove(),5000)}
+setInterval(makeHeart,1800);
+</script>
+</body></html>
