@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Christmas with u ♡</title>
 <style>
+  
 :root{--pink:#f5a9c5;--hot:#d96b98;--cream:#fff4ec;--wine:#873d60;--dark:#54283f;--soft:#ffe1eb;--pixel:"Courier New",monospace}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--dark);font-family:var(--pixel);background:radial-gradient(circle at 12% 18%,#fff9 0 2px,transparent 3px),radial-gradient(circle at 85% 28%,#fff9 0 2px,transparent 3px),linear-gradient(180deg,#f8c5d7 0%,#fce1e8 52%,#fff0e8 100%);background-size:90px 90px,120px 120px,auto;transition:background .4s}
@@ -129,5 +130,7 @@ function makeSnow(){const s=document.createElement('span');s.className='snow';s.
 setInterval(makeSnow,320);
 function makeHeart(){const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','ღ'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*15)+'px';h.style.color=['#d96b98','#bd6288','#ed8caf'][Math.floor(Math.random()*3)];document.body.appendChild(h);setTimeout(()=>h.remove(),5000)}
 setInterval(makeHeart,1800);
+<link rel="icon" type="image/png" href="./favicon.png">
+
 </script>
 </body></html>
