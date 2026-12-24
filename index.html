@@ -45,7 +45,7 @@ button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #a94d75}button:fo
 <main class="wrap">
   <div class="tiny">✦ UN PEQUEÑO REGALITO ✦</div>
   <h1>Christmas with u ♡</h1>
-  <p class="subtitle">Un pequeño rinconcito navideño hecho especialmente para ti.<br>Estoy feliz de compartir otro pedacito de estas fechas contigo.</p>
+  <p class="subtitle">Un pequeño rinconcito navideño hecho especialmente para ti.<br>Estoy feliz de compartir esta fecha contigo.</p>
   <section class="panel" aria-label="Nuestra ilustración navideña">
     <div class="art-frame">
       <img src="dibujo.png" alt="Nuestro dibujo frente al arbolito de Navidad" onerror="this.style.display='none';document.getElementById('artPlaceholder').style.display='block'">
@@ -77,11 +77,15 @@ button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #a94d75}button:fo
     <h2 id="letterTitle">Feliz navidad mi niño ♡</h2>
     <p id="letterText">Mi amor:
 
-Quería hacerte un regalito distinto esta Navidad. Aunque no pueda entregártelo en persona, quería crear algo que fuera solamente nuestro.
+Nuestra primera navidad juntos yayy!! Para esta Navidad pensé en hacer algo diferente algo solo para los dos. Se que no puedo darte un regalo irl, pero pensé en hacer algo que siempre puedas volver a ver y recordarme.
 
-Gracias por todos los momentos bonitos, las risas, las partidas y por hacer que incluso los días normales tengan algo especial.
+Gracias por todos esos hermosos momentos que has pasado conmigo; compartiendo todo lo divertido, la risas y la alegría que me haces sentir cuando hablamos.
 
-Espero que te guste este pequeño rincón. Lo hice con mucho cariño para ti.
+Cuando pienso en todos esos momentos que hemos pasado juntos y el futuro que nos queda me hace sentir feliz pensando en todos los recuerdos y los días y las navidades que aún tenemos por delante.
+
+Para ti quería hacer algo que no fuera solo un regalo común (sabes que tampoco puedo gastar mi plata :cry:) sino que quise hacer algo en lo que pudiera poner todo mi amor por ti. 
+
+Aunque sea muy simple puse mucho amor y esfuerzo en él. Espero te guste este pequeño regalito y veas todo el esfuerzo que he puesto en él por ti. Gracias por ser parte de mi vida y hacerme tan feliz mi niñito hermoso
 
 Te quiero muchísimo. ♡</p>
     <button class="close" id="closeLetter" type="button">Close ♡</button>
@@ -108,15 +112,15 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){letterModal.classLi
 
 const toast=document.getElementById('achievementToast'),toastText=document.getElementById('toastText');
 let toastTimer;
-function achievement(title,description){toast.querySelector('strong').textContent='ACHIEVEMENT UNLOCKED!';toastText.textContent=title+' — '+description;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),3900)}
+function achievement(title,description){toast.querySelector('strong').textContent='LOGRO DESBLOQUEADO!';toastText.textContent=title+' — '+description;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),3900)}
 const gifts=[
-  {title:'A little reminder ♡',text:'Eres una de mis personas favoritas. Gracias por hacer que tantos días sean especiales.'},
-  {title:'Co-op forever 🎮',text:'Mi parte favorita siempre será compartir partidas, risas y momentos contigo.'},
-  {title:'One more hug (for later) ♡',text:'Este regalito viene con un abrazo pendiente para cuando podamos vernos.'}
+  {title:'Un pequeño recordatorio ♡',text:'Eres mi persona favorita. Gracias por hacer que mis días sean especiales estando junto a ti.'},
+  {title:'Mi Player 1 para siempre',text:'Mi parte favorita siempre será compartir partidas, risas y momentos contigo.'},
+  {title:'Un abrazito (para más tarde) ♡',text:'Este regalito viene con un abrazo (y quizas un besito 👀) pendiente para cuando podamos vernos.'}
 ];
 document.querySelectorAll('.gift').forEach(btn=>btn.addEventListener('click',()=>{
  const i=Number(btn.dataset.gift);document.getElementById('giftTitle').textContent=gifts[i].title;document.getElementById('giftText').textContent=gifts[i].text;giftModal.classList.add('open');
- if(!btn.classList.contains('opened')){btn.classList.add('opened');btn.querySelector('small').textContent='Opened ♡';achievement('Little treasure','You opened a present!')}
+ if(!btn.classList.contains('opened')){btn.classList.add('opened');btn.querySelector('small').textContent='Opened ♡';achievement('Pequeño tesoro','Abriste un regalo!')}
 }));
 const found=new Set();
 document.querySelectorAll('.star').forEach(btn=>btn.addEventListener('click',()=>{
